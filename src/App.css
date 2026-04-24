@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'SEGA';
+  src: url('./assets/fonts/sega.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+h1.f1 {
+  font-family: 'SEGA' !important; 
+  font-weight: 200;
+  color: #0ccac4;
+}
