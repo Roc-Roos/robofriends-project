@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'SEGA';
-  src: url('./assets/fonts/sega.ttf') format('truetype');
+  src: url('./containers/sega.ttf') format('truetype');
   font-style: normal;
   font-weight: normal;
 }
